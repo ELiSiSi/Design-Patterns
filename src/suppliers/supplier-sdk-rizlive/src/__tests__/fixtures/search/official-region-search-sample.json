@@ -1,0 +1,76 @@
+{
+  "provenance": "official sample provided from RateHawk / ETG B2B v3 API contract",
+  "capturedAt": "2026-07-21T21:38:00.000Z",
+  "status": "ok",
+  "data": {
+    "hotels": [
+      {
+        "id": "access_international_hotel_annex",
+        "rates": [
+          {
+            "match_hash": "m-d580b80f-4189-5020-ba37-b0a73f4b67a3",
+            "daily_prices": ["23.60"],
+            "meal": "nomeal",
+            "payment_options": {
+              "payment_types": [
+                {
+                  "amount": "98.60",
+                  "show_amount": "22.10",
+                  "currency_code": "PLN",
+                  "show_currency_code": "EUR",
+                  "type": "deposit",
+                  "cancellation_penalties": {
+                    "policies": [
+                      {
+                        "start_at": null,
+                        "end_at": "2020-04-24T17:00:00",
+                        "amount_charge": "0.00",
+                        "amount_show": "0.00"
+                      }
+                    ],
+                    "free_cancellation_before": "2020-04-24T17:00:00"
+                  }
+                }
+              ]
+            },
+            "room_name": "Standard Double (double bed)"
+          }
+        ]
+      },
+      {
+        "id": "rila_muam_castle_hotel",
+        "rates": [
+          {
+            "match_hash": "m-854d6b9f-82ee-56d8-bd0e-e585edec3a89",
+            "daily_prices": ["27.47"],
+            "meal": "nomeal",
+            "payment_options": {
+              "payment_types": [
+                {
+                  "amount": "114.75",
+                  "show_amount": "25.50",
+                  "currency_code": "PLN",
+                  "show_currency_code": "EUR",
+                  "type": "deposit",
+                  "cancellation_penalties": {
+                    "policies": [
+                      {
+                        "start_at": null,
+                        "end_at": "2020-04-24T17:00:00",
+                        "amount_charge": "0.00",
+                        "amount_show": "0.00"
+                      }
+                    ],
+                    "free_cancellation_before": "2020-04-24T17:00:00"
+                  }
+                }
+              ]
+            },
+            "room_name": "Standard Double (double bed)"
+          }
+        ]
+      }
+    ],
+    "total_hotels": 7
+  }
+}

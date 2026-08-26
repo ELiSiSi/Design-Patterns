@@ -1,0 +1,78 @@
+{
+  "provenance": "synthetic edge case aligned with ETG B2B v3 API contract",
+  "capturedAt": "2026-07-20T10:00:00.000Z",
+  "redactionNotes": "Sanitized test fixture with 2 hotels, multiple rate options (BB, RO, HB, AI), and deposit/now/hotel payment types",
+  "status": "ok",
+  "data": {
+    "hotels": [
+      {
+        "hid": 10001,
+        "rates": [
+          {
+            "match_hash": "hash_10001_1",
+            "meal_data": {
+              "value": "breakfast"
+            },
+            "payment_options": {
+              "payment_types": [
+                {
+                  "type": "now",
+                  "amount": "450.00",
+                  "currency_code": "SAR",
+                  "show_amount": "450.00",
+                  "show_currency_code": "SAR"
+                }
+              ]
+            },
+            "cancellation_penalties": [
+              {
+                "amount": "100.00",
+                "currency_code": "SAR"
+              }
+            ],
+            "free_cancellation_before": "2026-08-20T12:00:00"
+          },
+          {
+            "match_hash": "hash_10001_2",
+            "meal_data": {
+              "value": "no_meals"
+            },
+            "payment_options": {
+              "payment_types": [
+                {
+                  "type": "now",
+                  "amount": "400.00",
+                  "currency_code": "SAR",
+                  "show_amount": "400.00",
+                  "show_currency_code": "SAR"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "hid": 10002,
+        "rates": [
+          {
+            "match_hash": "hash_10002_1",
+            "meal_data": {
+              "value": "half_board"
+            },
+            "payment_options": {
+              "payment_types": [
+                {
+                  "type": "deposit",
+                  "amount": "750.00",
+                  "currency_code": "SAR",
+                  "show_amount": "750.00",
+                  "show_currency_code": "SAR"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

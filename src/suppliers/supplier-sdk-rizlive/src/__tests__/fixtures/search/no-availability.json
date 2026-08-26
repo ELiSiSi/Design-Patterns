@@ -1,0 +1,9 @@
+{
+  "provenance": "official sample",
+  "capturedAt": "2026-07-20T10:00:00.000Z",
+  "redactionNotes": "Sanitized empty search response",
+  "status": "ok",
+  "data": {
+    "hotels": []
+  }
+}

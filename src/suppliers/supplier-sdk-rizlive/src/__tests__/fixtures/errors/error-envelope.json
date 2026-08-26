@@ -1,0 +1,7 @@
+{
+  "provenance": "official sample",
+  "capturedAt": "2026-07-20T10:00:00.000Z",
+  "redactionNotes": "Sanitized ETG error response envelope",
+  "status": "error",
+  "error": "invalid_credentials"
+}

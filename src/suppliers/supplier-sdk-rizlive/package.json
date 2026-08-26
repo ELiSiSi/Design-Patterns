@@ -1,0 +1,40 @@
+{
+  "name": "@rehletna/supplier-sdk-rizlive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "RizLive / ETG supplier adapter — Anti-Corruption Layer for ETG B2B API v3",
+  "engines": {
+    "node": ">=20"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "content:import": "tsx src/content/cli/import.ts",
+    "content:get": "tsx src/content/cli/get-hotel.ts",
+    "content:inspect": "tsx src/content/cli/inspect.ts",
+    "content:import-destinations": "tsx src/content/cli/import-destinations.ts",
+    "content:import-hotels": "tsx src/content/cli/import-hotels.ts"
+  },
+  "dependencies": {
+    "@rehletna/contracts": "workspace:*",
+    "@rehletna/db": "workspace:*",
+    "fast-xml-parser": "^5.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.1"
+  }
+}
