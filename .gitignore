@@ -20,3 +20,4 @@ pnpm-debug.log*
 yarn-debug.log*
 
 src/suppliers/supplier-sdk-rizlive/node_modules/
+src/suppliers/supplier-sdk-rizlive/src/__tests__/*.live.test.ts
