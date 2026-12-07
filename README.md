@@ -1,5 +1,7 @@
 # Design Patterns Practical Project
 
+Patterns applied in TypeScript to a hotel-supplier integration: one problem per folder, the pattern chosen, why the simpler option was rejected, and the trade-off of using it. Includes Adapter, Factory, Strategy and Dependency Injection, with tests.
+
 ## 1. هدف المشروع
 
 هذا المشروع تطبيق عملي لأنماط التصميم باستخدام TypeScript، بهدف إثبات القدرة على:
